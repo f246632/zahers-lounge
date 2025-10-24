@@ -1,0 +1,72 @@
+{
+  "categories": [
+    {
+      "name": "Coffee & Hot Drinks",
+      "items": [
+        {"name": "Espresso", "price": "2.50€"},
+        {"name": "Cappuccino", "price": "3.50€"},
+        {"name": "Latte Macchiato", "price": "3.80€"},
+        {"name": "Flat White", "price": "3.80€"},
+        {"name": "Americano", "price": "2.80€"},
+        {"name": "Hot Chocolate", "price": "3.50€"},
+        {"name": "Chai Latte", "price": "4.00€"},
+        {"name": "Tea Selection", "price": "2.50€"}
+      ]
+    },
+    {
+      "name": "Signature Cocktails",
+      "items": [
+        {"name": "Zaher's Special Mojito", "price": "8.50€", "description": "Fresh mint, lime, white rum, soda"},
+        {"name": "Berlin Mule", "price": "9.00€", "description": "Vodka, ginger beer, lime, cucumber"},
+        {"name": "Passion Fruit Martini", "price": "9.50€", "description": "Vanilla vodka, passion fruit, prosecco"},
+        {"name": "Espresso Martini", "price": "9.00€", "description": "Vodka, coffee liqueur, fresh espresso"},
+        {"name": "Aperol Spritz", "price": "7.50€", "description": "Aperol, prosecco, soda"},
+        {"name": "Old Fashioned", "price": "10.00€", "description": "Bourbon, bitters, sugar, orange"}
+      ]
+    },
+    {
+      "name": "Beers & Ciders",
+      "items": [
+        {"name": "Pilsner (0.3L)", "price": "3.50€"},
+        {"name": "Pilsner (0.5L)", "price": "4.50€"},
+        {"name": "Wheat Beer (0.5L)", "price": "4.80€"},
+        {"name": "Craft Beer Selection", "price": "5.50€"},
+        {"name": "Cider (0.3L)", "price": "4.00€"}
+      ]
+    },
+    {
+      "name": "Wine & Prosecco",
+      "items": [
+        {"name": "House White Wine (0.2L)", "price": "5.00€"},
+        {"name": "House Red Wine (0.2L)", "price": "5.00€"},
+        {"name": "Prosecco (0.1L)", "price": "5.50€"},
+        {"name": "Prosecco Bottle", "price": "28.00€"}
+      ]
+    },
+    {
+      "name": "Soft Drinks",
+      "items": [
+        {"name": "Fresh Orange Juice", "price": "4.00€"},
+        {"name": "Lemonade", "price": "3.50€"},
+        {"name": "Cola / Sprite", "price": "3.00€"},
+        {"name": "Still / Sparkling Water", "price": "2.50€"},
+        {"name": "Fresh Smoothies", "price": "5.50€"}
+      ]
+    },
+    {
+      "name": "Snacks",
+      "items": [
+        {"name": "Olives & Bread", "price": "4.50€"},
+        {"name": "Cheese Platter", "price": "9.00€"},
+        {"name": "Hummus & Vegetables", "price": "6.50€"},
+        {"name": "Mixed Nuts", "price": "4.00€"}
+      ]
+    }
+  ],
+  "specialties": [
+    "Große Auswahl an Biersorten (Large selection of beer varieties)",
+    "Expertly crafted cocktails",
+    "Premium coffee from local roasters",
+    "Daily happy hour specials"
+  ]
+}

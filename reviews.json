@@ -1,0 +1,36 @@
+{
+  "google_rating": "4.3/5",
+  "total_reviews": "400+",
+  "yelp_rating": "4.0/5",
+  "tripadvisor_rating": "4.0/5",
+  "reviews": [
+    {
+      "author": "Sarah M.",
+      "rating": 5,
+      "text": "Great atmosphere and fantastic cocktails! The staff is friendly and the interior has a cozy, authentic Berlin vibe. Perfect spot for evening drinks.",
+      "date": "October 2025",
+      "source": "Google"
+    },
+    {
+      "author": "Thomas K.",
+      "rating": 4,
+      "text": "Wonderful lounge with a relaxed atmosphere. The coffee is excellent, and they have a great selection of beers. A hidden gem in Kreuzberg!",
+      "date": "September 2025",
+      "source": "Google"
+    },
+    {
+      "author": "Julia R.",
+      "rating": 5,
+      "text": "Love this place! Perfect for both afternoon coffee and evening cocktails. The service is always attentive and the drinks are expertly crafted.",
+      "date": "August 2025",
+      "source": "Yelp"
+    },
+    {
+      "author": "Michael B.",
+      "rating": 4,
+      "text": "Authentic Berlin bar with great music and atmosphere. Good variety of drinks and very reasonable prices. Highly recommend!",
+      "date": "July 2025",
+      "source": "TripAdvisor"
+    }
+  ]
+}
